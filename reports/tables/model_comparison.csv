@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,capture_at_20%,train_seconds
+Logistic,0.7517,0.0908,0.5424,1.0001
+LightGBM,0.7489,0.1053,0.539,0.9694
+XGBoost,0.7503,0.1034,0.5476,1.1913

@@ -1,0 +1,17 @@
+feature,psi,flag
+tenure_months,0.012700914727964056,stable
+digital_logins_30d,0.010020887551846644,stable
+bureau_score,0.0025813595313937824,stable
+age,0.0022893344160875777,stable
+income,0.0002200405363832461,stable
+log_income,0.0002200405363832461,stable
+balance_trend_3m,0.0001749357503569516,stable
+num_products,7.552491712842242e-05,stable
+avg_balance,6.338768188879447e-05,stable
+products_added_3m,5.689342175209055e-08,stable
+has_payroll_deposit,0.0,stable
+has_savings,0.0,stable
+has_chequing,0.0,stable
+has_investments,0.0,stable
+has_mortgage,0.0,stable
+declined_card_offer_12m,0.0,stable

@@ -1,0 +1,6 @@
+family,columns,contribution_mean,ci_low,ci_high,verdict
+capacity,"income, log_income, bureau_score, avg_balance, balance_trend_3m",0.073,0.0484,0.0987,keep
+momentum_engagement,"digital_logins_30d, products_added_3m",0.0381,0.0155,0.0625,keep
+profile,"age, segment, province, acquisition_channel, tenure_months",0.0208,0.0017,0.0407,keep
+wallet_share,"has_chequing, has_savings, has_mortgage, has_investments, has_payroll_deposit, num_products",0.005,-0.0102,0.0189,no clear gain
+prior_refusals,declined_card_offer_12m,0.0042,-0.0086,0.0162,no clear gain

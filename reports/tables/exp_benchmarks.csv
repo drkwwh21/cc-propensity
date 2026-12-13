@@ -1,0 +1,4 @@
+strategy,capture_at_20% (95% CI),pr_auc
+Random,"19.8% [17.5%, 22.0%]",0.025
+Rules score,"45.2% [42.6%, 48.2%]",0.064
+LightGBM,"53.9% [51.0%, 56.8%]",0.105

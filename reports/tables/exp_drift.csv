@@ -1,0 +1,11 @@
+feature,psi,flag
+digital_logins_30d,0.0132,stable
+tenure_months,0.0061,stable
+bureau_score,0.001,stable
+age,0.001,stable
+balance_trend_3m,0.0002,stable
+log_income,0.0001,stable
+income,0.0001,stable
+avg_balance,0.0001,stable
+num_products,0.0,stable
+products_added_3m,0.0,stable
